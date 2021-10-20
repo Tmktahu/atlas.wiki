@@ -10,3 +10,7 @@ If you are interesting in submitting an icon to be added, these are the requirem
 - It should ideally be a `png` file.
 
 Send your logo to Fryke#0746 on Discord along with your faction name, and I'll add it ASAP.
+
+Here is an example of what an icon submission would be:
+
+![](https://i.imgur.com/XRNM7mz.png)
