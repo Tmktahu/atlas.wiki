@@ -11,6 +11,10 @@ This page is just a central location where I can keep track of QA tasks that nee
   - Panning with mouse wheel
   - Panning with right mouse button
   - Rotate camera with both mouse buttons together
+- Object Display
+  - Points that are hidden are not rendered
+  - Vectors that are hidden are not rendered
+  - Points that are set to auto-scale retain their visual size regardless of how far the camera is from the point
 - Object Interaction
   - Double-clicking an object focuses your camera on it
   - Hovering over a point, vector, or moon/planet displays hover-text with the name of the object and relevant coordinate
