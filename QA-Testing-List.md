@@ -200,3 +200,12 @@ This page is just a central location where I can keep track of QA tasks that nee
 - When the widget is displaying belt information, the View Belt Info button is changed to a View Description button
 - Belt information is formatted and readable
 - If there is no belt information, an empty state message is displayed
+
+### Old Data Dialog
+
+- When an old data structure has been identified, the OldDataDialog is shown and app initialization is halted
+- Information about the old data structure update is displayed
+- If the app is Electron, a file path selector is visible and usable
+- Save/Backup Current Data button saves the currently outdated data to the target file or downloads a JSON from the browser
+- Update Data To New Structure button correctly migrates existing old data to the new structure
+- App does a full reload after migration is complete
