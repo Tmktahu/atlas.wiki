@@ -160,8 +160,12 @@ This page is just a central location where I can keep track of QA tasks that nee
 - Widget can be closed via the X button
 - Can click Select JSON File to open a system dialog to select a JSON file
 - Label of Select JSON File button changes to reflect the file name once a file is selected
-- Clicking Load Data reads the JSON file and populates the widget with information
-- TODO, flush this out after the import widget is updated
+- Clicking Load Data reads the JSON file and populates the table with information
+  - Name, Coordinate, and Group are displayed for each point
+  - Can select what points to import via checkboxes
+- User can switch between Skip and Replace merging modes
+- Switch has a tooltip that explains the two modes
+- Clicking Import triggers a confirmation popup before merging the points into the system
 
 ### Coordinate Conversion Widget
 
