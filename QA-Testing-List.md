@@ -1,4 +1,4 @@
-# QA Testing Task List
+# QA Testing List
 
 This page is just a central location where I can keep track of QA tasks that need to be done before releases. Most of this will be features that need to be tested and checked for bugs.
 
