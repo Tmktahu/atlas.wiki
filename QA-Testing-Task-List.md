@@ -142,3 +142,57 @@ This page is just a central location where I can keep track of QA tasks that nee
 - Create button is disabled until all required fields are set
 - Clicking Create button creates the vector. New vector can be seen in the VectorManagementWidget table
 - Clicking Cancel closes the widget
+
+### Save Data Widget
+
+- On Electron, this widget opens when the user clicks Save Data on the Left Nav
+- Widget can be closed via the X button
+- Can flip between the two saving options
+- If custom is selected, can click Choose File Path button to open a system dialog to select a file path
+- Clicking Save saves the map data as JSON data to the target file
+
+### Import Widget
+
+- Widget can be closed via the X button
+- Can click Select JSON File to open a system dialog to select a JSON file
+- Label of Select JSON File button changes to reflect the file name once a file is selected
+- Clicking Load Data reads the JSON file and populates the widget with information
+- TODO, flush this out after the import widget is updated
+
+### Coordinate Conversion Widget
+
+- Widget opens at the top left of the page
+- Widget has instructions about copy/paste format
+- Widget has 2 input columns
+  - Can select a coordinate grid for conversion from the dropdown
+  - Can input XYZ coordinates
+  - On change, the other input column is automatically updated with converted coordinates
+  - Can click the open-external button to open a new tab to the currently selected grid's information page
+  - Can click Clear button to reset inputs to 0,0,0
+  - Can click Paste button to paste clipboard into inputs
+  - Can click Copy button to copy inputs into clipboard
+
+### Controls Widget
+
+- Controls widget is positioned correctly on the left side of the screen
+- Text can be selected, but otherwise the widget consumes no pointer actions
+- Widget remains positioned correctly as page is resized
+- Widget contains correct control information
+
+### Info Widget
+
+- Widget can be closed via the X button
+- Information updates live as user clicks on objects in the map
+- Object icon, name, type, and coordinate are all displayed correctly
+- For points, the following actions are available:
+  - View = view the point
+  - Copy Coord = copies the coordinate to clipboard
+  - Edit = opens the WaypointManagementWidget + WaypointCRUDWidget in edit mode with correct information
+  - Delete = triggers a confirmation popup before deleting the point and closing the InfoWidget
+- For moons/planets, the following actions are available:
+  - View = view the planet/moon
+  - Copy Coord = copies the coordinate to clipboard
+  - View Belt Info = only available on objects that have a belt. Flips the InfoWidget to display belt information
+- When the widget is displaying belt information, the View Belt Info button is changed to a View Description button
+- Belt information is formatted and readable
+- If there is no belt information, an empty state message is displayed
